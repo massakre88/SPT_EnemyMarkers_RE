@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>EnemyMarkers_RE</AssemblyName>
+    <RootNamespace>enemymarkers_re</RootNamespace>
+    <Version>1.1.0</Version>
+    <Nullable>disable</Nullable>
+    <OutputType>Library</OutputType>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EftGameDir Condition="'$(EftGameDir)' == ''">D:\Escape From Tarkov SPT 5.0.0</EftGameDir>
+    <BepInExCoreDir>$(EftGameDir)\BepInEx\core</BepInExCoreDir>
+    <InteropDir>$(EftGameDir)\BepInEx\interop</InteropDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx.Core">
+      <HintPath>$(BepInExCoreDir)\BepInEx.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BepInEx.Unity.IL2CPP">
+      <HintPath>$(BepInExCoreDir)\BepInEx.Unity.IL2CPP.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2CppInterop.Runtime">
+      <HintPath>$(BepInExCoreDir)\Il2CppInterop.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="$(InteropDir)\*.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="InstallPlugin" AfterTargets="Build" Condition="Exists('$(EftGameDir)')">
+    <MakeDir Directories="$(EftGameDir)\BepInEx\plugins\EnemyMarkers_RE" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(EftGameDir)\BepInEx\plugins\EnemyMarkers_RE" />
+  </Target>
+</Project>

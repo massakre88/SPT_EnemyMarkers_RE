@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "EnemyMarkers_RE/1.1.0": {
+        "runtime": {
+          "EnemyMarkers_RE.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EnemyMarkers_RE/1.1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

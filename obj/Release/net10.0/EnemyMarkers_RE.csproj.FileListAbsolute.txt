@@ -1,0 +1,20 @@
+F:\新建文件夹 (2)\EnemyMarkers_RE\obj\Release\net10.0\EnemyMarkers_RE.csproj.AssemblyReference.cache
+F:\新建文件夹 (2)\EnemyMarkers_RE\obj\Release\net10.0\EnemyMarkers_RE.GeneratedMSBuildEditorConfig.editorconfig
+F:\新建文件夹 (2)\EnemyMarkers_RE\obj\Release\net10.0\EnemyMarkers_RE.csproj.CoreCompileInputs.cache
+F:\新建文件夹 (2)\EnemyMarkers_RE\bin\Release\net10.0\EnemyMarkers_RE.deps.json
+F:\新建文件夹 (2)\EnemyMarkers_RE\bin\Release\net10.0\EnemyMarkers_RE.dll
+F:\新建文件夹 (2)\EnemyMarkers_RE\bin\Release\net10.0\EnemyMarkers_RE.pdb
+F:\新建文件夹 (2)\EnemyMarkers_RE\obj\Release\net10.0\EnemyMarkers_RE.dll
+F:\新建文件夹 (2)\EnemyMarkers_RE\obj\Release\net10.0\refint\EnemyMarkers_RE.dll
+F:\新建文件夹 (2)\EnemyMarkers_RE\obj\Release\net10.0\EnemyMarkers_RE.pdb
+F:\新建文件夹 (2)\EnemyMarkers_RE\obj\Release\net10.0\ref\EnemyMarkers_RE.dll
+F:\SPT_5.0.0-EnemyMarkers_RE_1.0.0\bin\Release\net10.0\EnemyMarkers_RE.deps.json
+F:\SPT_5.0.0-EnemyMarkers_RE_1.0.0\bin\Release\net10.0\EnemyMarkers_RE.dll
+F:\SPT_5.0.0-EnemyMarkers_RE_1.0.0\bin\Release\net10.0\EnemyMarkers_RE.pdb
+F:\SPT_5.0.0-EnemyMarkers_RE_1.0.0\obj\Release\net10.0\EnemyMarkers_RE.csproj.AssemblyReference.cache
+F:\SPT_5.0.0-EnemyMarkers_RE_1.0.0\obj\Release\net10.0\EnemyMarkers_RE.GeneratedMSBuildEditorConfig.editorconfig
+F:\SPT_5.0.0-EnemyMarkers_RE_1.0.0\obj\Release\net10.0\EnemyMarkers_RE.csproj.CoreCompileInputs.cache
+F:\SPT_5.0.0-EnemyMarkers_RE_1.0.0\obj\Release\net10.0\EnemyMarkers_RE.dll
+F:\SPT_5.0.0-EnemyMarkers_RE_1.0.0\obj\Release\net10.0\refint\EnemyMarkers_RE.dll
+F:\SPT_5.0.0-EnemyMarkers_RE_1.0.0\obj\Release\net10.0\EnemyMarkers_RE.pdb
+F:\SPT_5.0.0-EnemyMarkers_RE_1.0.0\obj\Release\net10.0\ref\EnemyMarkers_RE.dll
